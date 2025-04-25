@@ -15,6 +15,4 @@
     * [request](#HTTP-request-(test))
     * [response](#HTTP-response-(test))
 
-
-
 </details>
